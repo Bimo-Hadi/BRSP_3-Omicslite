@@ -29,6 +29,8 @@ Di waktu selanjutnya, buka **Code → Codespaces** lalu klik codespace yang suda
 | 3 · Phylogenetics | [`week3/week3_phylogenetics.sh`](week3/week3_phylogenetics.sh) |
 | 4–5 · Project | *tersedia di Minggu 4* |
 
+[Galaxy Result for Week 2](https://galaxy-main.usegalaxy.org/u/bimo-hadi/h/brsp-week-2-e-coli-k-12-annotation)
+
 **Cara mengikuti panduan:** buka file panduan di editor, lalu salin satu blok perintah setiap kali ke terminal. Shortcut: blok baris yang ingin dijalankan, tekan **Ctrl+Shift+P** (Mac: **Cmd+Shift+P**), lalu pilih **"Terminal: Run Selected Text in Active Terminal"**.
 
 ## Menyimpan pekerjaan
