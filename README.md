@@ -31,6 +31,8 @@ Di waktu selanjutnya, buka **Code → Codespaces** lalu klik codespace yang suda
 
 [Galaxy Result for Week 2](https://galaxy-main.usegalaxy.org/u/bimo-hadi/h/brsp-week-2-e-coli-k-12-annotation)
 
+[Galaxy Result for Week 3](https://galaxy-main.usegalaxy.org/u/bimo-hadi/h/brsp-week-3-16s-tree)
+
 **Cara mengikuti panduan:** buka file panduan di editor, lalu salin satu blok perintah setiap kali ke terminal. Shortcut: blok baris yang ingin dijalankan, tekan **Ctrl+Shift+P** (Mac: **Cmd+Shift+P**), lalu pilih **"Terminal: Run Selected Text in Active Terminal"**.
 
 ## Menyimpan pekerjaan
